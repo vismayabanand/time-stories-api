@@ -28,9 +28,6 @@ def normalize_whitespace(s: str) -> str:
 
 
 def html_strip_tags(s: str) -> str:
-    """
-    Remove tags from a small HTML fragment (basic approach).
-    """
     s = re.sub(r"<script\b[^>]*>.*?</script>", " ", s, flags=re.I | re.S)
     s = re.sub(r"<style\b[^>]*>.*?</style>", " ", s, flags=re.I | re.S)
     s = re.sub(r"<[^>]+>", " ", s)
